@@ -4,7 +4,7 @@
 
 ## 客户端下载
 
-官网首页的两个下载按钮从 `public/downloads/latest.json` 读取安装包地址。版本 0.4.0 提供适用于 Apple 芯片的 macOS DMG 和 Windows x64 安装程序。两个文件的 HTTPS 地址、字节数和 SHA-256 同时记录在 `public/downloads/0.4.0/manifest.json`。
+官网首页的两个下载按钮从 `public/downloads/latest.json` 读取安装包地址。版本 0.5.0 提供适用于 Apple 芯片的 macOS DMG 和 Windows x64 安装程序。两个文件的 HTTPS 地址、字节数和 SHA-256 同时记录在 `public/downloads/0.5.0/manifest.json`。
 
 ## 预览与构建
 
@@ -22,7 +22,7 @@ npm run dev
 ## 导入新版安装包
 
 ```sh
-npm run stage:release -- /path/to/downloads/0.4.0 0.4.0
+npm run stage:release -- /path/to/downloads/0.5.0 0.5.0
 npm run verify:release
 npm run build
 ```
