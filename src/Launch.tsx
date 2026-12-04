@@ -128,9 +128,9 @@ export default function Launch() {
             </h1>
             <p className="launch-intro">
               从一个问题，到一份清晰的结果。
-              <br />与 AI 一起整理实验数据、探索分析技能，
+              <br />在桌面版中，让 AI 编写并自动运行分析，
               <br className="launch-desktop-break" />
-              让科研中的下一步，更容易开始。
+              实时查看日志、图表与输出文件。
             </p>
             <div className="launch-cta">
               <a href={workbenchLink('chat')} className="launch-primary">
@@ -205,8 +205,8 @@ export default function Launch() {
           <a href={workbenchLink('chat')}>
             <span className="launch-path-number">01</span>
             <div>
-              <h2>从问题开始</h2>
-              <p>把分析需求，变成可检查的步骤。</p>
+              <h2>从需求到结果</h2>
+              <p>桌面 AI 自动运行脚本，图表随结果呈现。</p>
             </div>
             <ArrowUpRight size={20} />
           </a>
