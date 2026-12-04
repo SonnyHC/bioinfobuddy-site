@@ -1,17 +1,17 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "assets": {
     "macos": {
-      "name": "BioInfoBuddy-0.3.3-macOS-arm64.dmg",
-      "bytes": 475464916,
-      "sha256": "91e8d26ecf2f3d73063cce1e61644f67d780987005cf7f9e190c0c316f068e5a",
-      "url": "https://github.com/SonnyHC/bioinfobuddy-site/releases/download/v0.3.3/BioInfoBuddy-0.3.3-macOS-arm64.dmg"
+      "name": "BioInfoBuddy-0.3.4-macOS-arm64.dmg",
+      "bytes": 475468383,
+      "sha256": "4277d0d873e9d6335f977f98b9d22d5bd1a71bfce88eb48d5a1c7600599ae2e8",
+      "url": "https://github.com/SonnyHC/bioinfobuddy-site/releases/download/v0.3.4/BioInfoBuddy-0.3.4-macOS-arm64.dmg"
     },
     "windows": {
-      "name": "BioInfoBuddy-0.3.3-Windows-x64-Setup.exe",
-      "bytes": 503224084,
-      "sha256": "77c8d457a3018c99689f487a6aef84cf989640d149cf347201ce11f2df9ecc32",
-      "url": "https://github.com/SonnyHC/bioinfobuddy-site/releases/download/v0.3.3/BioInfoBuddy-0.3.3-Windows-x64-Setup.exe"
+      "name": "BioInfoBuddy-0.3.4-Windows-x64-Setup.exe",
+      "bytes": 503224162,
+      "sha256": "91630af481615ad4ae4db4ace821748c97c9c8d1a350c517c3c58169a80e159e",
+      "url": "https://github.com/SonnyHC/bioinfobuddy-site/releases/download/v0.3.4/BioInfoBuddy-0.3.4-Windows-x64-Setup.exe"
     }
   }
 }
