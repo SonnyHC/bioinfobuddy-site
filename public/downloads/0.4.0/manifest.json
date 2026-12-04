@@ -1,0 +1,17 @@
+{
+  "version": "0.4.0",
+  "assets": {
+    "macos": {
+      "name": "BioInfoBuddy-0.4.0-macOS-arm64.dmg",
+      "bytes": 475502540,
+      "sha256": "6c284723b5e10482b8112678f6020b24a549bd65616f4ff53154b60412fc199a",
+      "url": "https://github.com/SonnyHC/bioinfobuddy-site/releases/download/v0.4.0/BioInfoBuddy-0.4.0-macOS-arm64.dmg"
+    },
+    "windows": {
+      "name": "BioInfoBuddy-0.4.0-Windows-x64-Setup.exe",
+      "bytes": 503246179,
+      "sha256": "00d4f94a335abb55757ad0150d6d12f2a282c4ec34a847cf859750b13f6b5920",
+      "url": "https://github.com/SonnyHC/bioinfobuddy-site/releases/download/v0.4.0/BioInfoBuddy-0.4.0-Windows-x64-Setup.exe"
+    }
+  }
+}
